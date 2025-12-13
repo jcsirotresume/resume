@@ -118,7 +118,7 @@ disable404 = true
         enable = true
         icon = "fa-user"
         title = "Who I am"
-        summary = "I am a senior software development engineer with 20 years of experience in various domains, mainly digital signature, Public Key Infrastructure and Cloud Native. I love designing softwares, sharing knowledge and best practices with development teams to help them build better products."
+        summary = "Senior Software Development Engineer with 25 years of backend experience in Java, Go, and TypeScript. I have deep expertise in cryptography (PKI, digital signatures), Cloud Native technologies, and CI/CD pipelines. I enjoy designing technical solutions that empower teams and boost productivity. Passionate about knowledge sharing, I actively participate in and organize meetups and conferences."
 
     # Experiences section
     [params.experiences]
