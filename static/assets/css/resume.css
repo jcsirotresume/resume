@@ -1,0 +1,32 @@
+.skills-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.skills-list li {
+  margin-bottom: 6px;
+}
+
+.sidebar-wrapper .education-container .item {
+  text-align: left;
+}
+
+.sidebar-wrapper .education-container .degree,
+.sidebar-wrapper .education-container .meta,
+.sidebar-wrapper .education-container .time {
+  position: static;
+  overflow-wrap: break-word;
+}
+
+.main-wrapper .experiences-section .upper-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 16px;
+}
+
+.main-wrapper .experiences-section .time {
+  position: static;
+  white-space: nowrap;
+}
