@@ -133,6 +133,7 @@ disable404 = true
         details = '''_Digital Sport_ Unit
 - Support development teams with deep technical expertise in backend (occasionally frontend), CI/CD pipelines, and Cloud Native architectures
 - Collaborate with other staff-level engineers and technical leaders on cross-cutting topics (such as Generative AI, CI/CD, API quality, etc.) to define company-wide technical direction through presentations, training sessions, and proof-of-concepts
+- Design a shared AI-powered chatbot service for Digital Sport Unit applications, using RAG to retrieve answers from ingested documents via vector search
 - Design and develop a unified CI/CD solution across the Business Unit'''
         [[params.jobs.list]]
         position = "Staff Engineer"
