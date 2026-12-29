@@ -20,7 +20,7 @@ jobs:
           # extended: true
 
       - name: Build
-        run: hugo --minify
+        run: hugo --minify --destination "$RUNNER_TEMP/resume-site"
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4.0.0
@@ -29,5 +29,5 @@ jobs:
           deploy_key: ${{ secrets.ACTIONS_DEPLOY_KEY }}
           external_repository: jcsirotresume/jcsirotresume.github.io
           publish_branch: master
-          publish_dir: ./public
+          publish_dir: ${{ runner.temp }}/resume-site
           cname: cv.sirot.org

@@ -1,5 +1,5 @@
 baseURL = "https://cv.sirot.org/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Jean-Christophe Sirot Resume"
 theme = "hugo-orbit-jc-theme"
 googleAnalytics = "UA-161581817-1"
