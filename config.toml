@@ -118,17 +118,25 @@ disable404 = true
         enable = true
         icon = "fa-user"
         title = "Who I am"
-        summary = "Senior Software Development Engineer with 25 years of backend experience in Java, Go, and TypeScript. I have deep expertise in cryptography (PKI, digital signatures), Cloud Native technologies, and CI/CD pipelines. I enjoy designing technical solutions that empower teams and boost productivity. Passionate about knowledge sharing, I actively participate in and organize meetups and conferences."
+        summary = "Staff Engineer with 25 years of backend experience in Java, Go, and TypeScript, with deep expertise in cryptography (PKI, digital signatures), Cloud Native technologies, and CI/CD pipelines. I thrive at the intersection of technical leadership and developer productivity, designing solutions that empower engineering teams and reduce time-to-production. Passionate about knowledge sharing, I actively speak at and organize meetups and conferences."
 
     # Experiences section
     [params.experiences]
         enable = true
         icon = "fa-briefcase"
         title = "Experiences"
-        
+
         [[params.jobs.list]]
         position = "Staff Engineer"
-        dates = "Dec 2021 — Present"
+        dates = "Jul 2023 — Present"
+        company = "Decathlon, Paris"
+        details = '''_Digital Sport_ Unit
+- Support development teams with deep technical expertise in backend (occasionally frontend), CI/CD pipelines, and Cloud Native architectures
+- Collaborate with other staff-level engineers and technical leaders on cross-cutting topics (such as Generative AI, CI/CD, API quality, etc.) to define company-wide technical direction through presentations, training sessions, and proof-of-concepts
+- Design and develop a unified CI/CD solution across the Business Unit'''
+        [[params.jobs.list]]
+        position = "Staff Engineer"
+        dates = "Dec 2021 — Jul 2023"
         company = "Aircall, Paris"
         details = '''Developer Productivity team
 - Develop and promote internal tools along with best practices for the backend teams (AWS / Serverless micro-services / typescript)
@@ -175,19 +183,19 @@ disable404 = true
         [[params.jobs.list]]
         position = "Build & Quality Assurance Manager"
         dates = "Apr 2011 — Nov 2013"
-        company = "Cryptolog, Paris"
+        company = "Universign, Paris"
         details = "Lead of the quality assurance team. Management of the build environments (Windows, Linux, OSX) and tools for the dev teams. Development of the software quality guides and quality metrics analysis."
 
         [[params.jobs.list]]
         position = "Lead Developer"
         dates = "Jan 2005 — Apr 2011"
-        company = "Cryptolog, Paris"
+        company = "Universign, Paris"
         details = "Technical lead of digital signature product suite. Manager of a development team of 4 people"
 
         [[params.jobs.list]]
         position = "Security Software Engineer"
         dates = "Oct 2002 — Jan 2005"
-        company = "Cryptolog, Paris"
+        company = "Universign, Paris"
         details = "Development of libraries and servers applications in the digital signature and Public Key Infrastructure fields. Most develoment was made with Java and C."
 
     # Extra activities section
@@ -200,8 +208,8 @@ disable404 = true
         [[params.activities.list]]
         position = "Co-founder"
         dates = "May 2022-Present"
-        company = "Kubernetes Community Days France"
-        details = "Creation of Kubernetes Community Days France 2023, a conference focused on Cloud-Native and DevOps, sponsored by the Cloud Native Computing Foundation, which took place in Paris on March 7th, 2023."
+        company = "Kubernetes Community Days France 2023 / Cloud Native Days France 2026"
+        details = "Creation of Kubernetes Community Days France 2023 and Cloud Native Days France 2026, a conference focused on Cloud-Native and DevOps, which took place in Paris on March 2023 and February 2026."
 
         [[params.activities.list]]
         position = "Co-founder"
@@ -213,13 +221,20 @@ disable404 = true
         position = "Crew member"
         dates = "Nov 2015 — Present"
         company = "Paris Java User Group"
-        details = "Member of the team organizing the [Paris JUG](https://https://www.parisjug.org/) monthly meetup. Since 2016 I am responsible of the *Young Blood*, the Paris JUG January event where some unexperienced speakers are coached and invited to do a 15 minute talk in front of the JUG public."
+        details = "Member of the team organizing the [Paris JUG](https://www.parisjug.org/) monthly meetup. Since 2016 I am responsible of the *Young Blood*, the Paris JUG January event where some unexperienced speakers are coached and invited to do a 15 minute talk in front of the JUG public."
 
     # Talks section
     [params.talks]
         enable = true
         icon = "fa-comments"
         title = "Speaker experience"
+
+        [[params.talks.list]]
+        title = "Dagger Modules : un couteau suisse pour moderniser vos pipelines de CI/CD"
+        url = "https://youtu.be/URWc1K9Fux8"
+        date = "Apr 2025"
+        conference = "Paris JUG & Devoxx France 2025, Paris, France"
+        details = "Une découverte des Dagger modules permettant de moderniser et de régler de nombreux problèmes classiques des pipelines de CI/CD."
 
         [[params.talks.list]]
         title = "Conference: La Cryptanalyse d'Enigma : entre espionnage et mathématiques"
