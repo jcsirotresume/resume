@@ -30,7 +30,7 @@ disable404 = true
     # Profile section
     [params.profile]
         name = "Jean-Christophe Sirot"
-        tagline = "Staff Engineer"
+        tagline = "Staff / Senior Staff / Principal Engineer | Technical Strategy, Platform & Developer Productivity"
         avatar = "profile.jpg"
 
     # Contact section
@@ -40,7 +40,7 @@ disable404 = true
         [[params.contact.list]]
         class = "email"
         icon = "fa-envelope"
-        url = "mailto: jc@sirot.org"
+        url = "mailto:jc@sirot.org"
         title = "jc@sirot.org"
 
         [[params.contact.list]]
@@ -117,8 +117,40 @@ disable404 = true
     [params.summary]
         enable = true
         icon = "fa-user"
-        title = "Who I am"
-        summary = "Staff Engineer with 25 years of backend experience in Java, Go, and TypeScript, with deep expertise in cryptography (PKI, digital signatures), Cloud Native technologies, and CI/CD pipelines. I thrive at the intersection of technical leadership and developer productivity, designing solutions that empower engineering teams and reduce time-to-production. Passionate about knowledge sharing, I actively speak at and organize meetups and conferences."
+        title = "Professional Summary"
+        summary = "Staff Engineer focused on shaping technical direction, establishing engineering practices, and improving developer productivity across teams. With 25 years building backend and cloud-native platforms using Java, Go, TypeScript, and C, I bring experience across CI/CD, identity, cryptography, PKI, and digital signatures. I turn cross-team needs into reusable platforms and practices, and share knowledge through conferences, community leadership, and speaker mentoring."
+
+    [params.skills]
+        enable = true
+        icon = "fa-cogs"
+        title = "Core Skills"
+
+        [[params.skills.list]]
+        skill = "Technical strategy and engineering practices"
+
+        [[params.skills.list]]
+        skill = "Platform engineering and developer productivity"
+
+        [[params.skills.list]]
+        skill = "Backend architecture"
+
+        [[params.skills.list]]
+        skill = "CI/CD and reusable GitHub Actions workflows"
+
+        [[params.skills.list]]
+        skill = "Cloud-native architecture and Kubernetes"
+
+        [[params.skills.list]]
+        skill = "Java, Go, and TypeScript"
+
+        [[params.skills.list]]
+        skill = "AWS serverless and Amazon Cognito"
+
+        [[params.skills.list]]
+        skill = "Cryptography, PKI, digital signatures, and timestamping"
+
+        [[params.skills.list]]
+        skill = "Generative AI and retrieval-augmented generation (RAG)"
 
     # Experiences section
     [params.experiences]
@@ -127,77 +159,85 @@ disable404 = true
         title = "Experiences"
 
         [[params.jobs.list]]
-        position = "Staff Engineer"
-        dates = "Jul 2023 — Present"
         company = "Decathlon, Paris"
-        details = '''_Digital Sport_ Unit
-- Support development teams with deep technical expertise in backend (occasionally frontend), CI/CD pipelines, and Cloud Native architectures
-- Collaborate with other staff-level engineers and technical leaders on cross-cutting topics (such as Generative AI, CI/CD, API quality, etc.) to define company-wide technical direction through presentations, training sessions, and proof-of-concepts
-- Design a shared AI-powered chatbot service for Digital Sport Unit applications, using RAG to retrieve answers from ingested documents via vector search
-- Design and develop a unified CI/CD solution across the Business Unit'''
-        [[params.jobs.list]]
-        position = "Staff Engineer"
-        dates = "Dec 2021 — Jul 2023"
-        company = "Aircall, Paris"
-        details = '''Developer Productivity team
-- Develop and promote internal tools along with best practices for the backend teams (AWS / Serverless micro-services / typescript)
-- Collaborate with the architecture team to define the backend reference architecture'''
+
+            [[params.jobs.list.roles]]
+            position = "Staff Engineer"
+            dates = "Jul 2023 — Present"
+            details = '''_Digital Sport_ Unit
+- Shape technical direction and engineering practices across the business unit with staff engineers and technical leaders, including work on CI/CD, API quality, and generative AI
+- Designed and developed a unified CI/CD platform serving approximately 15 products and engineering teams
+- Created an AI-assisted migration skill to guide teams adopting the shared reusable GitHub Actions workflows
+- Advise development teams on backend engineering, CI/CD, and cloud-native architecture
+- Designed a shared RAG chatbot service that retrieves answers from ingested documents using vector search'''
 
         [[params.jobs.list]]
-        position = "Lead Software Engineer"
-        dates = "May 2020 — Dec 2021"
         company = "Aircall, Paris"
-        details = '''Led the Authentication team of 7 people. The team was responsible for:
-- Extracting the authentication module from a Rails monolith, developing and deploying the new authentication stack
-- Ensuring seamless migration of the customer authentication database'''
+
+            [[params.jobs.list.roles]]
+            position = "Staff Engineer"
+            dates = "Dec 2021 — Jul 2023"
+            details = '''Developer Productivity team
+- Set backend engineering practices and delivered internal tools for teams building AWS serverless microservices in TypeScript
+- Partnered with the architecture team to define and promote the backend reference architecture'''
+
+            [[params.jobs.list.roles]]
+            position = "Lead Software Engineer"
+            dates = "May 2020 — Dec 2021"
+            details = '''Led a 7-person Authentication team.
+- Extracted authentication from a Rails monolith and built a production AWS Lambda and Amazon Cognito microservice
+- Led the progressive authentication migration for more than 20,000 business customers, including multi-account customers, rolling out by customer tier (Tier 3, then Tier 2, then Tier 1)
+- Planned the customer authentication database migration to preserve continuity of access'''
 
         [[params.jobs.list]]
-        position = "Software Engineer"
-        dates = "Oct 2017 — Jan 2020"
         company = "Docker Inc, Paris"
-        details = '''
-- Development of a platform to automatically run E2E tests of Kubernetes in order to verify the integration with Docker Entreprise.
-- Work on the certification of Docker Entreprise as a CNCF Certified Kubernetes platform.
-- Docker Compose maintainer / support engineer
-- Docker App developer, worked on the CNAB specification conformance for Docker App'''
+
+            [[params.jobs.list.roles]]
+            position = "Software Engineer"
+            dates = "Oct 2017 — Jan 2020"
+            details = '''
+- Built a platform to run Kubernetes end-to-end tests automatically and validate integration with Docker Enterprise
+- Contributed to Docker Enterprise's certification as a CNCF Certified Kubernetes platform
+- Maintained Docker Compose and supported its users
+- Developed Docker App conformance to the CNAB specification'''
 
         [[params.jobs.list]]
-        position = "Lead Developer / Java Expert"
-        dates = "Feb 2016 — Sep 2017"
         company = "Weborama, Paris"
-        details = '''As the lead developer of the BigSea team, I was responsible for the migration of the proof of concept product from Apache Storm to a production-ready Kubernetes-based application that creates sociological, demographic, and behavioral profiles.
-- Developed and implemented new features using Java, Hadoop, and Spark
-- Successfully migrated the application to a Kubernetes cluster running on AWS EC2 instances'''
+
+            [[params.jobs.list.roles]]
+            position = "Lead Developer / Java Expert"
+            dates = "Feb 2016 — Sep 2017"
+            details = '''Led the BigSea team's migration of a proof of concept from Apache Storm to a production-ready Kubernetes application for sociological, demographic, and behavioral profiling.
+- Developed product features with Java, Hadoop, and Spark
+- Deployed the application to a Kubernetes cluster on AWS EC2'''
 
         [[params.jobs.list]]
-        position = "Quality Assurance Manager"
-        dates = "Nov 2014 — Feb 2016"
         company = "Arkena, Ivry-sur-Seine"
-        details = "Manager of the Arkena QA team: 6 engineers in Paris and Stockholm"
+
+            [[params.jobs.list.roles]]
+            position = "Quality Assurance Manager"
+            dates = "Nov 2014 — Feb 2016"
+            details = "Managed a six-engineer QA team across Paris and Stockholm"
+
+            [[params.jobs.list.roles]]
+            position = "CDN Quality Assurance Engineer"
+            dates = "Dec 2013 — Nov 2014"
+            details = "Designed and launched a CDN validation platform, automating validation of CDN components"
 
         [[params.jobs.list]]
-        position = "CDN Quality Assurance Engineer"
-        dates = "Dec 2013 — Nov 2014"
-        company = "Arkena, Ivry-sur-Seine"
-        details = "Design and setup the new Arkena CDN validation platform. Automation of the CDN components validation process"
-
-        [[params.jobs.list]]
-        position = "Build & Quality Assurance Manager"
-        dates = "Apr 2011 — Nov 2013"
         company = "Universign, Paris"
-        details = "Lead of the quality assurance team. Management of the build environments (Windows, Linux, OSX) and tools for the dev teams. Development of the software quality guides and quality metrics analysis."
 
-        [[params.jobs.list]]
-        position = "Lead Developer"
-        dates = "Jan 2005 — Apr 2011"
-        company = "Universign, Paris"
-        details = "Technical lead of digital signature product suite. Manager of a development team of 4 people"
+            [[params.jobs.list.roles]]
+            position = "Build & QA Manager"
+            dates = "Apr 2011 — Nov 2013"
+            details = "Led the QA team and managed build environments across Windows, Linux, and macOS. Established developer tools, software quality guidance, and quality metrics analysis."
 
-        [[params.jobs.list]]
-        position = "Security Software Engineer"
-        dates = "Oct 2002 — Jan 2005"
-        company = "Universign, Paris"
-        details = "Development of libraries and servers applications in the digital signature and Public Key Infrastructure fields. Most develoment was made with Java and C."
+            [[params.jobs.list.roles]]
+            position = "Lead Developer / Security Software Engineer"
+            dates = "Oct 2002 — Apr 2011"
+            details = '''Progressed from Security Software Engineer to Lead Developer for Universign's digital-signature product suite; led a 4-person development team.
+- Developed Java and C backend components for Universign’s SaaS, including server seals, timestamping, and PKI services
+- Contributed to a distributed PKI deployed across Ingenico factories, using nCipher cryptographic hardware under stringent security controls; Universign retained custody of the root keys in offline HSMs'''
 
     # Extra activities section
     [params.activities]
@@ -208,21 +248,21 @@ disable404 = true
 
         [[params.activities.list]]
         position = "Co-founder"
-        dates = "May 2022-Present"
+        dates = "May 2022 — Present"
         company = "Kubernetes Community Days France 2023 / Cloud Native Days France 2026"
-        details = "Creation of Kubernetes Community Days France 2023 and Cloud Native Days France 2026, a conference focused on Cloud-Native and DevOps, which took place in Paris on March 2023 and February 2026."
+        details = "Co-founded and organized Kubernetes Community Days France 2023 and Cloud Native Days France 2026 in Paris, focused on cloud-native technologies and DevOps."
 
         [[params.activities.list]]
         position = "Co-founder"
         dates = "May 2016 — Present"
         company = "Association Cloud Native Paris (CNCF Paris), Paris"
-        details = "Creation of a non-profit organisation to promote Cloud Native concepts, technologies and the [Cloud Native Computing Foundation](https://cncf.io). We organize one meetup per month on [meetup.com](https://meetup.com/fr-FR/Cloud-Native-Computing-Paris/)."
+        details = "Co-founded a non-profit promoting cloud-native technologies and the [Cloud Native Computing Foundation](https://cncf.io). The association organizes a monthly [meetup](https://meetup.com/fr-FR/Cloud-Native-Computing-Paris/)."
 
         [[params.activities.list]]
         position = "Crew member"
         dates = "Nov 2015 — Present"
         company = "Paris Java User Group"
-        details = "Member of the team organizing the [Paris JUG](https://www.parisjug.org/) monthly meetup. Since 2016 I am responsible of the *Young Blood*, the Paris JUG January event where some unexperienced speakers are coached and invited to do a 15 minute talk in front of the JUG public."
+        details = "Member of the team organizing the [Paris JUG](https://www.parisjug.org/) monthly meetup. Since 2016, I have led *Young Blood*, its January event where new speakers receive coaching and deliver a 15-minute talk."
 
     # Talks section
     [params.talks]
@@ -231,45 +271,45 @@ disable404 = true
         title = "Speaker experience"
 
         [[params.talks.list]]
-        title = "Dagger Modules : un couteau suisse pour moderniser vos pipelines de CI/CD"
+        title = "Dagger Modules: a Swiss Army knife for modernizing CI/CD pipelines (in French)"
         url = "https://youtu.be/URWc1K9Fux8"
         date = "Apr 2025"
         conference = "Paris JUG & Devoxx France 2025, Paris, France"
-        details = "Une découverte des Dagger modules permettant de moderniser et de régler de nombreux problèmes classiques des pipelines de CI/CD."
+        details = "An introduction to Dagger modules and how they address common CI/CD pipeline problems."
 
         [[params.talks.list]]
-        title = "Conference: La Cryptanalyse d'Enigma : entre espionnage et mathématiques"
+        title = "Enigma cryptanalysis: espionage and mathematics (in French)"
         url = "https://youtu.be/TnxPRKPpEoA"
         date = "Apr 2022"
         conference = "Devoxx France 2022, Paris, France"
-        details = "Une histoire de la machine de chiffrement Enigma et des attaques contre elle effectuées en Pologne et en Grande-Bretagne pendant la seconde guerre mondiale ([Slides](https://bit.ly/3CjArC2))"
+        details = "A history of the Enigma cipher machine and the attacks developed in Poland and Great Britain during World War II ([slides](https://bit.ly/3CjArC2))."
 
         [[params.talks.list]]
         title = "Developing New Applications with Docker App Package (workshop)"
         url = "https://www.openslava.sk/2019/#/workshops/04cbc435-e2bb-452a-9871-93d405282e9b"
         date = "Oct 2019"
         conference = "OpenSlava 19, Bratislava, Slovakia"
-        details = "Workshop details: [https://github.com/jcsirot/docker-app-workshop-dc19](https://github.com/jcsirot/docker-app-workshop-dc19)"
+        details = "Workshop materials: [github.com/jcsirot/docker-app-workshop-dc19](https://github.com/jcsirot/docker-app-workshop-dc19)."
 
         [[params.talks.list]]
-        title = "Cycle de vie des applications dans Kubernetes"
+        title = "Application lifecycle in Kubernetes (in French)"
         url = "https://youtu.be/-PrLE3FD6mw"
         date = "Apr 2019"
         conference = "Devoxx France 2019, Paris, France"
 
         [[params.talks.list]]
-        title = "Java dans Docker Bonnes pratiques (fr)"
+        title = "Java in Docker: best practices (in French)"
         url = "https://fr.slideshare.net/kanedafromparis/java-indocker-devoxxfr-2018"
         date = "Apr 2018"
         conference = "Devoxx France 2018, Paris, France and Devoxx Maroc, Marrakech, Nov 2018"
-        details = "Video [https://youtu.be/vzpU2jxrxJ8](https://youtu.be/vzpU2jxrxJ8)"
+        details = "Video: [youtu.be/vzpU2jxrxJ8](https://youtu.be/vzpU2jxrxJ8)."
 
         [[params.talks.list]]
-        title = "Raconte-moi X.509 : anatomie d'une autorité de certification (fr)"
+        title = "X.509 explained: anatomy of a certificate authority (in French)"
         url = "https://fr.slideshare.net/JeanChristopheSirot/racontemoi-x509-anatomie-dune-autorit-de-certification"
         date = "Apr 2017"
         conference = "Devoxx France 2017, Paris, France"
-        details = "Video [https://youtu.be/DK2mEx5g-2g](https://youtu.be/DK2mEx5g-2g)"
+        details = "Video: [youtu.be/DK2mEx5g-2g](https://youtu.be/DK2mEx5g-2g)."
 
     # Projects section
     [params.projects]
@@ -278,21 +318,16 @@ disable404 = true
         title = "Projects"
 
         [[params.projects.list]]
-        title = "Simple Furigana"
-        url = "https://ankiweb.net/shared/info/1444055400"
-        tagline = "An [Anki 2.1](https://apps.ankiweb.net/) add-on providing support for adding or removing furigana on Japanese content in cards."
+        title = "anki-card-agent"
+        url = "https://github.com/jcsirot/anki-card-agent"
+        tagline = "An AI-powered Anki flashcard generator for Japanese learning."
 
         [[params.projects.list]]
-        title = "go-polly-tts"
-        url = "https://github.com/jcsirot/go-polly-tts"
-        tagline = "A simple command line interface TTS generator using [Amazon Polly](https://aws.amazon.com/fr/polly/) webservice."
+        title = "rusto770"
+        url = "https://github.com/jcsirot/rusto770"
+        tagline = "A Thomson TO7/70 emulator written in Rust."
 
-        [[params.projects.list]]
-        title = "digest.js"
-        url = "https://github.com/jcsirot/digest.js"
-        tagline = "A toy library implementing digests, HMAC and PBKDF algorithms in javascript."
-        
         [[params.projects.list]]
         title = "Jenkins ansible plugin"
         url = "https://github.com/jenkinsci/ansible-plugin"
-        tagline = "A jenkins plugin to run [ansible](https://www.ansible.com/) ad-hoc commands and playbooks."
+        tagline = "A Jenkins plugin for running [Ansible](https://www.ansible.com/) ad hoc commands and playbooks."

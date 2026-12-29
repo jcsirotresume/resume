@@ -1,0 +1,8 @@
+<section class="section skills-section">
+    <h2 class="section-title">{{ .Site.Params.skills.title }}</h2>
+    <ul class="skills-list">
+        {{ range .Site.Params.skills.list }}
+        <li>{{ .skill }}</li>
+        {{ end }}
+    </ul>
+</section>
